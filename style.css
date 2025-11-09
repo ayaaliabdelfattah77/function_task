@@ -1,0 +1,51 @@
+/* تصميم الجسم والخلفية */
+body {
+  background: #425f7b;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* تصميم بطاقة التقرير */
+.card {
+  max-width: 400px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 18px 50px rgba(0,0,0,0.15);
+}
+
+/* عنوان التقرير */
+.card h1 {
+  color: #4a148c;
+  margin-bottom: 10px;
+}
+
+/* خط فاصل */
+.card hr {
+  border: 0;
+  border-top: 2px solid #eee;
+  margin: 15px 0;
+}
+
+/* عرض النتيجة */
+.card .score {
+  font-weight: bold;
+  color: #0d47a1;
+}
+
+/* الحالة */
+.card .status {
+  margin-top: 10px;
+  font-size: 1.1em;
+  color: #ff6f00;
+}
